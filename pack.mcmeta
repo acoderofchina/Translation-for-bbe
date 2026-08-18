@@ -1,0 +1,12 @@
+{
+    "pack": {
+        "description": {
+            "translate": "bbe.resource_pack.unofficial",
+            "fallback": "Unofficial translations for Better Block Entities"
+        },
+        "pack_format": 15,
+        "min_format": 15,
+        "max_format": 88,
+        "supported_formats": [15, 64]
+    }
+}
